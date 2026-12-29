@@ -20,3 +20,7 @@ h1 {font-size: clamp(2rem, 6vw, 3rem)}
 h2 {margin-top: 2em; font-size: 1.3rem}
 img {width: 7rem; border-radius: 23%; float: right; margin: 0 0 1rem 1rem}
 footer {border-top: 1px solid}
+.gallery {display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem}
+.gallery img {display: block; float: none; margin: 0; width: 100%; height: auto; border-radius: .65rem}
+.gallery a:focus-visible {outline: 3px solid #9d1734; outline-offset: 3px}
+@media (max-width: 34rem) {.gallery {grid-template-columns: repeat(2, 1fr); gap: .75rem}}
